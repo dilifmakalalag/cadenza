@@ -21,7 +21,7 @@
             <!-- Sidebar scroll-->
             <div>
                 <div class="brand-logo d-flex align-items-center justify-content-between">
-                    <a href="./index.html" class="text-nowrap logo-img">
+                    <a href="<?= base_url('/dashboard') ?>" class="text-nowrap logo-img">
                         Cadenza Music Jayapura
                     </a>
                     <div class="close-btn d-xl-none d-block sidebartoggler cursor-pointer" id="sidebarCollapse">
@@ -35,17 +35,36 @@
                             <iconify-icon icon="solar:menu-dots-linear" class="nav-small-cap-icon fs-4"></iconify-icon>
                             <span class="hide-menu">Menu-menu</span>
                         </li>
+
+                        <!-- Dashboard -->
                         <li class="sidebar-item">
-                            <a class="sidebar-link" href="./index.html" aria-expanded="false">
+                            <a class="sidebar-link" href="<?= base_url('/dashboard') ?>" aria-expanded="false">
                                 <i class="ti ti-atom"></i>
                                 <span class="hide-menu">Dashboard</span>
                             </a>
                         </li>
-                        <!-- ---------------------------------- -->
-                        <!-- Dashboard -->
-                        <!-- ---------------------------------- -->
+
+                        <!-- ================================== -->
+                        <!-- DATA INSTRUKTUR -->
+                        <!-- ================================== -->
                         <li class="sidebar-item">
-                            <a class="sidebar-link justify-content-between" href="#" aria-expanded="false">
+                            <a class="sidebar-link justify-content-between" href="<?= base_url('instruktur') ?>"
+                                aria-expanded="false">
+                                <div class="d-flex align-items-center gap-3">
+                                    <span class="d-flex">
+                                        <i class="ti ti-man"></i>
+                                    </span>
+                                    <span class="hide-menu">Data Instruktur</span>
+                                </div>
+                            </a>
+                        </li>
+
+                        <!-- ================================== -->
+                        <!-- DATA SISWA -->
+                        <!-- ================================== -->
+                        <li class="sidebar-item">
+                            <a class="sidebar-link justify-content-between" href="<?= base_url('siswa') ?>"
+                                aria-expanded="false">
                                 <div class="d-flex align-items-center gap-3">
                                     <span class="d-flex">
                                         <i class="ti ti-aperture"></i>
@@ -54,8 +73,13 @@
                                 </div>
                             </a>
                         </li>
+
+                        <!-- ================================== -->
+                        <!-- DATA NILAI -->
+                        <!-- ================================== -->
                         <li class="sidebar-item">
-                            <a class="sidebar-link justify-content-between" href="#" aria-expanded="false">
+                            <a class="sidebar-link justify-content-between" href="<?= base_url('nilai') ?>"
+                                aria-expanded="false">
                                 <div class="d-flex align-items-center gap-3">
                                     <span class="d-flex">
                                         <i class="ti ti-book"></i>
@@ -64,18 +88,13 @@
                                 </div>
                             </a>
                         </li>
+
+                        <!-- ================================== -->
+                        <!-- DATA PAKET -->
+                        <!-- ================================== -->
                         <li class="sidebar-item">
-                            <a class="sidebar-link justify-content-between" href="#" aria-expanded="false">
-                                <div class="d-flex align-items-center gap-3">
-                                    <span class="d-flex">
-                                        <i class="ti ti-scan"></i>
-                                    </span>
-                                    <span class="hide-menu">Data QR</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li class="sidebar-item">
-                            <a class="sidebar-link justify-content-between" href="#" aria-expanded="false">
+                            <a class="sidebar-link justify-content-between" href="<?= base_url('paket') ?>"
+                                aria-expanded="false">
                                 <div class="d-flex align-items-center gap-3">
                                     <span class="d-flex">
                                         <i class="ti ti-package"></i>
@@ -84,28 +103,28 @@
                                 </div>
                             </a>
                         </li>
+
+                        <!-- ================================== -->
+                        <!-- DATA GALERI -->
+                        <!-- ================================== -->
                         <li class="sidebar-item">
-                            <a class="sidebar-link justify-content-between" href="#" aria-expanded="false">
-                                <div class="d-flex align-items-center gap-3">
-                                    <span class="d-flex">
-                                        <i class="ti ti-man"></i>
-                                    </span>
-                                    <span class="hide-menu">Data Pengajar</span>
-                                </div>
-                            </a>
-                        </li>
-                        <li class="sidebar-item">
-                            <a class="sidebar-link justify-content-between" href="#" aria-expanded="false">
+                            <a class="sidebar-link justify-content-between" href="<?= base_url('galeri') ?>"
+                                aria-expanded="false">
                                 <div class="d-flex align-items-center gap-3">
                                     <span class="d-flex">
                                         <i class="ti ti-photo"></i>
                                     </span>
-                                    <span class="hide-menu">Data Gallery</span>
+                                    <span class="hide-menu">Data Galeri</span>
                                 </div>
                             </a>
                         </li>
+
+                        <!-- ================================== -->
+                        <!-- DATA TESTIMONI -->
+                        <!-- ================================== -->
                         <li class="sidebar-item">
-                            <a class="sidebar-link justify-content-between" href="#" aria-expanded="false">
+                            <a class="sidebar-link justify-content-between" href="<?= base_url('testimoni') ?>"
+                                aria-expanded="false">
                                 <div class="d-flex align-items-center gap-3">
                                     <span class="d-flex">
                                         <i class="ti ti-report"></i>
@@ -115,91 +134,41 @@
                             </a>
                         </li>
 
-
+                        <!-- ================================== -->
+                        <!-- DATA QR -->
+                        <!-- ================================== -->
                         <!-- <li class="sidebar-item">
-                            <a class="sidebar-link justify-content-between has-arrow" href="javascript:void(0)"
+                            <a class="sidebar-link justify-content-between" href="<?= base_url('/scan') ?>"
                                 aria-expanded="false">
                                 <div class="d-flex align-items-center gap-3">
                                     <span class="d-flex">
-                                        <i class="ti ti-layout-grid"></i>
+                                        <i class="ti ti-scan"></i>
                                     </span>
-                                    <span class="hide-menu">Front Pages</span>
+                                    <span class="hide-menu">Data QR</span>
                                 </div>
                             </a>
-                            <ul aria-expanded="false" class="collapse first-level">
-                                <li class="sidebar-item">
-                                    <a class="sidebar-link justify-content-between" href="#">
-                                        <div class="d-flex align-items-center gap-3">
-                                            <div class="round-16 d-flex align-items-center justify-content-center">
-                                                <i class="ti ti-circle"></i>
-                                            </div>
-                                            <span class="hide-menu">Homepage</span>
-                                        </div>
-                                    </a>
-                                </li>
-                                <li class="sidebar-item">
-                                    <a class="sidebar-link justify-content-between" href="#">
-                                        <div class="d-flex align-items-center gap-3">
-                                            <div class="round-16 d-flex align-items-center justify-content-center">
-                                                <i class="ti ti-circle"></i>
-                                            </div>
-                                            <span class="hide-menu">About Us</span>
-                                        </div>
-                                    </a>
-                                </li>
-                                <li class="sidebar-item">
-                                    <a class="sidebar-link justify-content-between" href="#">
-                                        <div class="d-flex align-items-center gap-3">
-                                            <div class="round-16 d-flex align-items-center justify-content-center">
-                                                <i class="ti ti-circle"></i>
-                                            </div>
-                                            <span class="hide-menu">Blog</span>
-                                        </div>
-                                    </a>
-                                </li>
-                                <li class="sidebar-item">
-                                    <a class="sidebar-link justify-content-between" href="#">
-                                        <div class="d-flex align-items-center gap-3">
-                                            <div class="round-16 d-flex align-items-center justify-content-center">
-                                                <i class="ti ti-circle"></i>
-                                            </div>
-                                            <span class="hide-menu">Blog Details</span>
-                                        </div>
-                                    </a>
-                                </li>
-                                <li class="sidebar-item">
-                                    <a class="sidebar-link justify-content-between" href="#">
-                                        <div class="d-flex align-items-center gap-3">
-                                            <div class="round-16 d-flex align-items-center justify-content-center">
-                                                <i class="ti ti-circle"></i>
-                                            </div>
-                                            <span class="hide-menu">Contact Us</span>
-                                        </div>
-                                    </a>
-                                </li>
-                                <li class="sidebar-item">
-                                    <a class="sidebar-link justify-content-between" href="#">
-                                        <div class="d-flex align-items-center gap-3">
-                                            <div class="round-16 d-flex align-items-center justify-content-center">
-                                                <i class="ti ti-circle"></i>
-                                            </div>
-                                            <span class="hide-menu">Portfolio</span>
-                                        </div>
-                                    </a>
-                                </li>
-                                <li class="sidebar-item">
-                                    <a class="sidebar-link justify-content-between" href="#">
-                                        <div class="d-flex align-items-center gap-3">
-                                            <div class="round-16 d-flex align-items-center justify-content-center">
-                                                <i class="ti ti-circle"></i>
-                                            </div>
-                                            <span class="hide-menu">Pricing</span>
-                                        </div>
-                                    </a>
-                                </li>
-                            </ul>
                         </li> -->
 
+                        <!-- ================================== -->
+                        <!-- MENU AKUN -->
+                        <!-- ================================== -->
+                        <!-- <li class="nav-small-cap mt-5">
+                            <iconify-icon icon="solar:user-linear" class="nav-small-cap-icon fs-4"></iconify-icon>
+                            <span class="hide-menu">Akun</span>
+                        </li> -->
+
+                        <!-- Logout -->
+                        <li class="sidebar-item">
+                            <a class="sidebar-link justify-content-between" href="<?= base_url('logout') ?>"
+                                aria-expanded="false">
+                                <div class="d-flex align-items-center gap-3">
+                                    <span class="d-flex">
+                                        <i class="ti ti-logout"></i>
+                                    </span>
+                                    <span class="hide-menu">Logout</span>
+                                </div>
+                            </a>
+                        </li>
                     </ul>
                 </nav>
                 <!-- End Sidebar navigation -->
@@ -232,7 +201,7 @@
                                 <div class="dropdown-menu dropdown-menu-end dropdown-menu-animate-up"
                                     aria-labelledby="drop2">
                                     <div class="message-body">
-                                        <a href="javascript:void(0)"
+                                        <!-- <a href="javascript:void(0)"
                                             class="d-flex align-items-center gap-2 dropdown-item">
                                             <i class="ti ti-user fs-6"></i>
                                             <p class="mb-0 fs-3">My Profile</p>
@@ -246,9 +215,9 @@
                                             class="d-flex align-items-center gap-2 dropdown-item">
                                             <i class="ti ti-list-check fs-6"></i>
                                             <p class="mb-0 fs-3">My Task</p>
-                                        </a>
-                                        <a href="./authentication-login.html"
-                                            class="btn btn-outline-primary mx-3 mt-2 d-block">Logout</a>
+                                        </a> -->
+                                        <a href="<?= base_url('logout') ?>"
+                                            class="btn btn-outline-danger mx-3 mt-2 d-block">Logout</a>
                                     </div>
                                 </div>
                             </li>
@@ -259,7 +228,7 @@
             <!--  Header End -->
             <div class="body-wrapper-inner">
                 <div class="container-fluid">
-                    <?=  $this->renderSection('') ?>
+                    <?=  $this->renderSection('content') ?>
                 </div>
             </div>
         </div>
@@ -273,6 +242,7 @@
     <script src="<?= base_url('/template/admin'); ?>/assets/js/dashboard.js"></script>
     <!-- solar icons -->
     <script src="https://cdn.jsdelivr.net/npm/iconify-icon@1.0.8/dist/iconify-icon.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.26.17/dist/sweetalert2.all.min.js"></script>
 </body>
 
 </html>
